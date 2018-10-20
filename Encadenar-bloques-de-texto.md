@@ -1,4 +1,3 @@
-@torre
 El encadenamiento de bloques de texto mediante digest, permite disponer de los bloques para su posterior tratamiento de forma sencilla; cosa que no ocurre cuando el encadenamiento se realiza mediante documentos pdf.
 
 ```ruby
