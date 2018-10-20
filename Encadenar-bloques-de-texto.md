@@ -1,4 +1,4 @@
-# Utilización de ficheros de texto
+# Encadenamiento de ficheros de texto
 1. Los ficheros son almacenados en caracteres en codificación establecida
 1. Cada fichero representa un bloque
 1. Cada fichero almacena:
