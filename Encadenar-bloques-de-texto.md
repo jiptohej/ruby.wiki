@@ -6,7 +6,15 @@
    1. El digest del bloque anterior
    1. Los datos o información 
    1. El número de cálculos habidos en la obtención del bloque
-   
+## Ejemplo de bloque
+```
+bloque 13:digest bloque anterior:ac896f1f4cbb939d8beb1ad30f8e2877984084fbc34c97de5d53697e7edcd36c
+11 c
+21 c
+ 3 c
+ 5 c
+iteraciones: 24
+```
 
 Dado que cada uno de los bloques está caracterizado por un tamaño (que puede observarse en el bloque **que le sigue**)
 
