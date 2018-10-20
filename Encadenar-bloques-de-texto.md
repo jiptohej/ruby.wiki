@@ -5,7 +5,7 @@
    1. El número de bloque
    1. El digest del bloque anterior
    1. Los datos o información 
-   1. El número de cálculos habidos en la obtención del bloque
+   1. El coste para la obtención del bloque
 ## Ejemplo de bloque
 ```
 bloque 13:digest bloque anterior:ac896f1f4cbb939d8beb1ad30f8e2877984084fbc34c97de5d53697e7edcd36c
