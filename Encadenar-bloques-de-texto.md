@@ -20,6 +20,12 @@ Dado que cada uno de los bloques está caracterizado por un tamaño (que puede o
 
 El encadenamiento de bloques de texto **mediante digest**, permite disponer de los bloques para su posterior tratamiento de forma sencilla; cosa que no ocurre cuando el encadenamiento se realiza mediante documentos pdf; ya que este último es de tratamiento más complicado que el tratamiento de un fichero de texto.
 
+## Generación de un bloque
+A continuación se muestra la función que genera un bloque; por ejemplo el fichero **bloque/13** al que se le suministran los argumentos:
+* nr_bloque (13)
+* md5_anterior (ac896f1f4cbb939d8beb1ad30f8e2877984084fbc34c97de5d53697e7edcd36c
+* datos (**11 c** \n** 21 c** \n **3 c** \n **5 c** \n)
+
 ```ruby
    def genBlock (nr_bloque, md5_anterior, datos)
       md5 = Digest::MD5.new
