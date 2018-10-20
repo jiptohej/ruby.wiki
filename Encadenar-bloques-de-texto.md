@@ -24,7 +24,7 @@ El encadenamiento de bloques de texto **mediante digest**, permite disponer de l
 A continuación se muestra la función que genera un bloque; por ejemplo el fichero **bloque/13** al que se le suministran los argumentos:
 * nr_bloque: 13
 * md5_anterior: ac896f1f4cbb939d8beb1ad30f8e2877984084fbc34c97de5d53697e7edcd36c
-* datos: **11 c** \n** 21 c** \n **3 c** \n **5 c** \n
+* datos: **11 c 21 c 3 c 5 c ** 
 
 ```ruby
    def genBlock (nr_bloque, md5_anterior, datos)
