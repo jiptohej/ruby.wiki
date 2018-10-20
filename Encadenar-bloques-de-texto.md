@@ -1,4 +1,16 @@
-El encadenamiento de bloques de texto mediante digest, permite disponer de los bloques para su posterior tratamiento de forma sencilla; cosa que no ocurre cuando el encadenamiento se realiza mediante documentos pdf.
+# Utilización de ficheros de texto
+1. Los ficheros son almacenados en caracteres en codificación establecida
+1. Cada fichero representa un bloque
+1. Cada fichero almacena:
+   1. El número de bloque
+   1. El digest del bloque anterior
+   1. Los datos o información 
+   1. El número de cálculos habidos en la obtención del bloque
+   
+
+Dado que cada uno de los bloques está caracterizado por un tamaño (que puede observarse en el bloque **que le sigue**)
+
+El encadenamiento de bloques de texto **mediante digest**, permite disponer de los bloques para su posterior tratamiento de forma sencilla; cosa que no ocurre cuando el encadenamiento se realiza mediante documentos pdf; ya que este último es de tratamiento más complicado que el tratamiento de un fichero de texto.
 
 ```ruby
    def genBlock (nr_bloque, md5_anterior, datos)
